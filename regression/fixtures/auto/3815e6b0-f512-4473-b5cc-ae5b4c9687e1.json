@@ -64,11 +64,11 @@
     "yandex_web": null
   },
   "motohud": {
-    "distance_m": 43758,
-    "duration_s": 3641,
-    "step_count": 62,
+    "distance_m": 45497,
+    "duration_s": 3644,
+    "step_count": 59,
     "router": "osrm",
-    "fetched_at": "2026-12-10T17:02:22.794Z",
+    "fetched_at": "2026-12-17T08:40:57.165Z",
     "fetch_error": null
   },
   "metrics": {
