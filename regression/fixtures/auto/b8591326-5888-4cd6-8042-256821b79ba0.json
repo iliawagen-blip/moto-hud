@@ -58,10 +58,10 @@
   },
   "motohud": {
     "distance_m": 96825,
-    "duration_s": 11023,
+    "duration_s": 11024,
     "step_count": 23,
     "router": "osrm",
-    "fetched_at": "2026-12-17T08:42:35.211Z",
+    "fetched_at": "2026-12-24T09:05:27.850Z",
     "fetch_error": null
   },
   "metrics": {
